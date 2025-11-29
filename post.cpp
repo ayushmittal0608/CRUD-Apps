@@ -32,10 +32,10 @@ fetchPOST(string& url, string& jsonData){
         // perform api call
         CURLcode res = curl_easy_perform(curl);
         if(res != CURLE_OK){
-            cerr << "cURL Error: " << curl_easy_strerror(res) << std::endl;
+            cerr << "cURL Error: " << curl_easy_strerror(res) << endl;
         }
         else{
-            cout << "Response: " << response << std::endl;
+            cout << "Response: " << response << endl;
         }
         // free up whole slist from headers
         curl_slist_free_all(headers);
